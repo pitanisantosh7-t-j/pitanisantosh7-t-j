@@ -1,6 +1,13 @@
+┌──(santhosh㉿github)-[~]
+└─$ whoami
 
-
-
+NAME       : P B S S SANTHOSH
+ROLE       : Data Science Engineering Student
+UNIVERSITY : Aditya University
+FIELD      : Data Science Engineering
+LOCATION   : India
+INTERESTS  : AI | Data Science | Development
+STATUS     : Always Learning...
 <!--
 **pitanisantosh7-t-j/pitanisantosh7-t-j** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
